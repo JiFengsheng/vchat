@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 显式声明 Ant Design 样式层 */
+/* @layer antd { */
+  /* 此处可添加 Ant Design 的自定义样式（如需） */
+/* } */
+
+@layer base {
+    .scrollbar-w-none {
+        scrollbar-width: none
+    }
+
+    .scrollbar-w-none::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* 全局主题色 CSS 变量 */
+    :root {
+        --theme-primary-color: #ff17a9;
+    }
+}
